@@ -1,2 +1,3 @@
-# AI_Phishing_Website
+# AI-Phishing-Website-Detection
 College Major Project
+
